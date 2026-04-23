@@ -1,0 +1,12 @@
+<section>
+  @for (item of products; track $index) {
+    <div class="card" style="width: 18rem;">
+      <img [src]="item.image" class="card-img-top" alt="product image">
+      <div class="card-body">
+        <h5 class="card-title">{{ item.name }}</h5>
+        <p class="card-text">nuts: {{ item.nuts ? "✅" : "✖️" }}</p>
+        <button class="btn btn-primary" (click)="sendData(item)">Click</button>
+      </div>
+    </div>
+  }
+</section>
